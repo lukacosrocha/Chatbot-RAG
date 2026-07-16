@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment secrets
+.env
+
+# Vector store (rebuild from documents)
+vectorstore/
+
+# Logs
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (raw source documents + intermediate) — confidential internal content
+data/processed/
+data/raw/
+# keep the folder structure, ignore the contents
+!data/processed/.gitkeep
+!data/raw/.gitkeep
+
+# Thesis support material (internal drafts, not for publication)
+briefing_capitulo4.txt
+tese_codigo_e_explicacao.txt
